@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+requests_log.txt
+brainstorm_pipeline.log
+venv/
+.env
+.DS_Store
